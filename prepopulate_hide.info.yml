@@ -1,7 +1,7 @@
 name: Prepopulate Hide
 type: module
 description: 'Allows hiding of defined fields when their values are prepopulated.'
-core_version_requirement: ^8.8 || ^9 || ^10
+core_version_requirement: ^8.8 || ^9 || ^10 || ^11
 package: Fields
 dependencies:
   - prepopulate:prepopulate
